@@ -11,6 +11,9 @@
 :root {
   --background: #ffffff;
   --foreground: #000000;
+  --muted: var(--gray-11);
+  --line: var(--gray-6);
+  --accent: var(--tomato-9);
   --font: "Symbols", "Switzer", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
   color-scheme: light;
 }
@@ -42,4 +45,93 @@ pre,
 kbd,
 samp {
   text-transform: none;
+}
+
+::selection {
+  background: var(--accent);
+  color: #fff;
+}
+
+.skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip:focus {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  padding: 4px 8px;
+  background: var(--background);
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+  background: var(--background);
+  font-size: 0.75rem;
+  line-height: 34px;
+  letter-spacing: -0.005em;
+  text-transform: uppercase;
+}
+
+.bar nav {
+  flex-basis: 100%;
+  border-top: 1px solid var(--line);
+}
+
+.bar ul {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.bar a {
+  display: block;
+  height: 34px;
+  border-right: 1px solid var(--line);
+  padding-inline: 8px;
+  white-space: nowrap;
+}
+
+.bar a:focus-visible {
+  outline-offset: -2px;
+}
+
+@media (hover: hover) {
+  .skip:hover,
+  .bar a:hover {
+    background: var(--accent);
+    color: #000;
+  }
+}
+
+@media (min-width: 48rem) {
+  .bar {
+    flex-wrap: nowrap;
+  }
+
+  .bar nav {
+    margin-left: auto;
+    flex-basis: auto;
+    border-top-width: 0;
+  }
+
+  .bar ul {
+    flex-wrap: nowrap;
+  }
+
+  .bar a {
+    padding-inline: 15px;
+  }
+
+  .bar li a {
+    border-right-width: 0;
+    border-left: 1px solid var(--line);
+  }
 }

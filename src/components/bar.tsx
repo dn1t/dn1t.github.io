@@ -8,7 +8,7 @@ const links = [
 
 export function Bar() {
   return (
-    <header>
+    <header class="bar">
       <a href="/">© {new Date().getFullYear()} David Lee</a>
       <nav>
         <ul>

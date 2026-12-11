@@ -5,7 +5,9 @@ import { Bar } from "./bar.tsx";
 export function Layout(props: ParentProps) {
   return (
     <>
-      <a href="#main">Skip to content</a>
+      <a class="skip" href="#main">
+        Skip to content
+      </a>
       <Bar />
       <main id="main">{props.children}</main>
     </>

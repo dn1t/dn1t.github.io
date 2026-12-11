@@ -1,0 +1,8 @@
+node_modules/
+
+dist/
+app.config.timestamp_*.js
+
+.DS_Store
+Thumbs.db
+._*

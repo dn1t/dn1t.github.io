@@ -5,19 +5,25 @@
   "license": "AGPL-3.0-only",
   "type": "module",
   "scripts": {
+    "prepare": "husky",
+    "lint": "oxlint --config .config/oxlint.config.ts --no-error-on-unmatched-pattern",
+    "fmt": "oxfmt --config .config/.oxfmtrc.json --no-error-on-unmatched-pattern",
     "dev": "vite",
     "build": "node scripts/build.ts",
-    "preview": "node scripts/preview.ts",
-    "lint": "oxlint src"
+    "preview": "node scripts/preview.ts"
   },
   "dependencies": {
     "@solidjs/web": "^2.0.5",
     "solid-js": "^2.0.5"
   },
   "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@solidjs/vite-plugin": "^3.0.1",
     "@types/node": "^26.6.11",
     "eslint-plugin-solid": "^0.20.1",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "typescript": "^7.0.2",

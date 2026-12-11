@@ -33,6 +33,15 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
+      - name: Restore Switzer from secrets
+        env:
+          SWITZER_1: ${{ secrets.SWITZER_1 }}
+          SWITZER_2: ${{ secrets.SWITZER_2 }}
+        run: |
+          test -n "$SWITZER_1" && test -n "$SWITZER_2" || { echo "::error::Secrets SWITZER_1 and SWITZER_2 are missing"; exit 1; }
+          mkdir -p src/assets
+          printf '%s%s' "$SWITZER_1" "$SWITZER_2" | base64 -d > src/assets/switzer.woff2
+
       - name: Build (fetches live star counts)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

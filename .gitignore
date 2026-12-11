@@ -7,3 +7,5 @@ app.config.timestamp_*.js
 .DS_Store
 Thumbs.db
 ._*
+
+src/assets/switzer.woff2

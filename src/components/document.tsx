@@ -1,6 +1,6 @@
 import type { ParentProps } from "solid-js";
 
-export default function Document(props: ParentProps) {
+export function Document(props: ParentProps) {
   return (
     <html lang="ko">
       <head>

@@ -18,6 +18,7 @@ export function Bar() {
                 <li>
                   <a href={link.href} target="_blank" rel="noopener noreferrer">
                     {link.label}
+                    <span class="sr-only"> (opens in a new tab)</span>
                   </a>
                 </li>
               );

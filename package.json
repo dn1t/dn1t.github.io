@@ -6,8 +6,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "serve": "vite preview",
+    "build": "node scripts/build.ts",
+    "preview": "node scripts/preview.ts",
     "lint": "oxlint src"
   },
   "dependencies": {

@@ -1,13 +1,13 @@
 import { For } from "solid-js";
 
-export const timeline = [
+const timeline = [
   { period: "2026–", title: "Hansung University", detail: "Student" },
   { period: "2020–", title: "remote-kakao", detail: "Author and maintainer" },
   { period: "2018", title: "Joined GitHub", detail: "@dn1t" },
   { period: "2017", title: "Started programming", detail: "" },
 ];
 
-export type Project = {
+type Project = {
   name: string;
   description: string;
   stack: string[];
@@ -80,6 +80,7 @@ const images = import.meta.glob<string>("../assets/projects/*.{webp,avif,png,jpg
   query: "?url",
   import: "default",
 });
+
 const imageFor = (name: string) => {
   const slug = name.toLowerCase().replace(/\s+/g, "-");
   return Object.entries(images).find(

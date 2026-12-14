@@ -54,10 +54,8 @@ export function ProjectTile(props: { project: StarredProject }) {
 
   const body = () => (
     <>
-      <span lang={ko(p().name)}>
-        {p().name}
-        {external() && <span class="sr-only"> (opens in a new tab)</span>}
-      </span>
+      <h2 lang={ko(p().name)}>{p().name}</h2>
+      {external() && <span class="sr-only"> (opens in a new tab)</span>}
       <span class="tile-desc muted" lang={ko(p().description)}>
         {p().description}
       </span>
@@ -74,7 +72,12 @@ export function ProjectTile(props: { project: StarredProject }) {
         </span>
         <span class="tile-meta">
           {p().year}
-          {p().stars && <span class="tile-stars">★{p().stars}</span>}
+          {p().stars && (
+            <span class="tile-stars">
+              <span aria-hidden="true">★{p().stars}</span>
+              <span class="sr-only">{` ${p().stars} ${p().stars === 1 ? "star" : "stars"}`}</span>
+            </span>
+          )}
         </span>
       </span>
     </>

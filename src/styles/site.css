@@ -34,7 +34,7 @@ body {
   color: var(--foreground);
   font-family: var(--font);
   font-size: 0.8125rem;
-  line-height: 17px;
+  line-height: round(nearest, 1.3em, 1px);
   font-weight: 500;
   letter-spacing: -0.005em;
   text-transform: lowercase;
@@ -207,7 +207,7 @@ main {
   display: block;
   margin-block: 20px 40px;
   font-size: 0.9375rem;
-  line-height: 19px;
+  line-height: round(nearest, 1.25em, 1px);
   text-wrap: pretty;
 }
 
@@ -283,11 +283,11 @@ main {
   }
 
   .grid.screen {
-    height: round(down, max(calc(100dvh - 35px), 579px), 1px);
+    height: round(down, max(calc(100dvh - 35px), 36.1875rem), 1px);
     grid-template-rows:
       repeat(
         2,
-        round(down, calc((round(down, max(calc(100dvh - 35px), 579px), 1px) - 3px) / 3), 1px)
+        round(down, calc((round(down, max(calc(100dvh - 35px), 36.1875rem), 1px) - 3px) / 3), 1px)
       )
       1fr;
   }
@@ -314,7 +314,7 @@ main {
   .timeline {
     display: grid;
     flex-grow: 1;
-    max-height: 144px;
+    max-height: 9rem;
     margin: auto -16px -16px;
     grid-template-rows: var(--rows);
   }
@@ -331,10 +331,10 @@ main {
   }
 
   .grid.screen {
-    height: round(down, max(calc(100dvh - 35px), 418px), 1px);
+    height: round(down, max(calc(100dvh - 35px), 26.125rem), 1px);
     grid-template-rows: round(
         down,
-        calc((round(down, max(calc(100dvh - 35px), 418px), 1px) - 2px) / 2),
+        calc((round(down, max(calc(100dvh - 35px), 26.125rem), 1px) - 2px) / 2),
         1px
       ) 1fr;
   }

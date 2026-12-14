@@ -14,11 +14,16 @@ export function Bar() {
         <ul>
           <For each={links}>
             {(link) => {
+              const external = link.href.startsWith("http");
               return (
                 <li>
-                  <a href={link.href} target="_blank" rel="noopener noreferrer">
+                  <a
+                    href={link.href}
+                    target={external ? "_blank" : undefined}
+                    rel={external ? "noopener noreferrer" : undefined}
+                  >
                     {link.label}
-                    <span class="sr-only"> (opens in a new tab)</span>
+                    {external && <span class="sr-only"> (opens in a new tab)</span>}
                   </a>
                 </li>
               );

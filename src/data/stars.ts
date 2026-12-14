@@ -18,7 +18,9 @@ async function fetchStars({ repo, href }: Project) {
 
     return stargazers_count || undefined;
   } catch (error) {
-    console.warn(`stars: ${repo}: ${(error as Error).message}; showing no count`);
+    const message = `stars: ${repo}: ${(error as Error).message}`;
+    if (process.env.CI) throw new Error(message, { cause: error });
+    console.warn(`${message}; showing no count`);
   }
 }
 

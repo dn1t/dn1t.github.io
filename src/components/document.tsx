@@ -6,7 +6,7 @@ import siteCSS from "../styles/site.css?url";
 
 export function Document(props: ParentProps) {
   return (
-    <html lang="ko">
+    <html lang="en">
       <head>
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />

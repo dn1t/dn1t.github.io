@@ -84,6 +84,8 @@ a:focus-visible {
   clip-path: inset(50%);
   white-space: nowrap;
   border-width: 0;
+  -webkit-user-select: none;
+  user-select: none;
 }
 
 .skip:focus {

@@ -9,6 +9,8 @@ const title = "david lee";
 const description = "Student developer and designer in Seoul. Making apps for iOS and the web.";
 const url = "https://tica.fun/";
 
+const copyScript = `addEventListener("copy",()=>{for(const{style}of document.querySelectorAll("body,.bar")){style.textTransform="none";setTimeout(()=>style.textTransform="")}})`;
+
 export function Document(props: ParentProps) {
   return (
     <html lang="en">
@@ -27,6 +29,8 @@ export function Document(props: ParentProps) {
         {/* oxlint-disable-next-line solid/no-innerhtml */}
         <style innerHTML={colorsCSS} />
         <link rel="stylesheet" href={siteCSS} />
+        {/* oxlint-disable-next-line solid/no-innerhtml */}
+        <script innerHTML={copyScript} />
       </head>
       <body>{props.children}</body>
     </html>

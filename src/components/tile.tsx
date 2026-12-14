@@ -9,8 +9,9 @@ export function IntroTile() {
   return (
     <li class="tile">
       <h1 class="intro-text">
-        <span class="muted">Student developer and designer in Seoul.</span> Making apps for iOS and
-        the web.
+        <span class="muted">Student developer and designer in Seoul.</span>
+        <br />
+        Making apps for iOS and the web.
       </h1>
       <h2 class="sr-only">Timeline</h2>
       <ul role="list" class="timeline" style={{ "--rows": rows }}>

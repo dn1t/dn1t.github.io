@@ -211,10 +211,6 @@ main {
   text-wrap: pretty;
 }
 
-.intro-text .muted {
-  display: block;
-}
-
 .timeline {
   margin: auto -20px -20px;
 }

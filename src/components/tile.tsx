@@ -18,12 +18,12 @@ type Project = {
 
 export const projects: Project[] = [
   {
-    name: "Seongbuk DRT",
+    name: "remote-kakao",
     description:
-      "Late-night ride-home bus for Seongbuk-gu students. Routes and timetables are built from each night’s bookings.",
-    stack: ["TypeScript", "Solid"],
-    year: "2026",
-    href: "https://github.com/dn1t/hansung-seongbuk-drt",
+      "Bridges Node.js and KakaoTalk running on your devices, with one API across platforms and transports.",
+    stack: ["TypeScript"],
+    year: "2020",
+    href: "https://github.com/dn1t/remote-kakao",
   },
   {
     name: "Backspin",
@@ -34,19 +34,19 @@ export const projects: Project[] = [
     href: "https://github.com/dn1t/Backspin",
   },
   {
-    name: "remote-kakao",
-    description:
-      "Bridges Node.js and KakaoTalk running on your devices, with one API across platforms and transports.",
-    stack: ["TypeScript"],
-    year: "2020",
-    href: "https://github.com/dn1t/remote-kakao",
-  },
-  {
     name: "The NoIE License",
     description: "A license created to expel Internet Explorer, the enemy of web standards.",
     stack: ["License"],
     year: "2020",
     href: "https://github.com/dn1t/The-NoIE-License",
+  },
+  {
+    name: "Seongbuk DRT",
+    description:
+      "Late-night ride-home bus for Seongbuk-gu students. Routes and timetables are built from each night’s bookings.",
+    stack: ["TypeScript", "Solid"],
+    year: "2026",
+    href: "https://github.com/dn1t/hansung-seongbuk-drt",
   },
 ];
 

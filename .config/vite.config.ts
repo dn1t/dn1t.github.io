@@ -1,7 +1,7 @@
 import solid from "@solidjs/vite-plugin";
 import { defineConfig, type Plugin } from "vite";
 
-import { buildSymbols, withSymbols } from "./scripts/symbols.ts";
+import { buildSymbols, withSymbols } from "../scripts/symbols.ts";
 
 const pages = (): Plugin => ({
   name: "tica:pages",

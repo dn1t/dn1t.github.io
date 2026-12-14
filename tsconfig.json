@@ -1,4 +1,5 @@
 {
+  "include": ["**/*", ".config/*"],
   "compilerOptions": {
     "target": "ESNext",
     "module": "ESNext",

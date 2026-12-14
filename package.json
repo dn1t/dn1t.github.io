@@ -9,7 +9,7 @@
     "lint": "oxlint --config .config/oxlint.config.ts --no-error-on-unmatched-pattern",
     "fmt": "oxfmt --config .config/.oxfmtrc.json --no-error-on-unmatched-pattern",
     "typecheck": "tsc --noEmit",
-    "dev": "vite",
+    "dev": "vite --config .config/vite.config.ts",
     "build": "node scripts/build.ts",
     "preview": "node scripts/preview.ts"
   },

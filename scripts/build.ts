@@ -10,6 +10,7 @@ const tmp = path.resolve(".build");
 const out = path.resolve("dist");
 
 await build({
+  configFile: ".config/vite.config.ts",
   logLevel: "warn",
   build: {
     ssr: "src/render.tsx",

@@ -1,5 +1,7 @@
 import { For } from "solid-js";
 
+import type { StarredProject } from "../data/stars.ts";
+
 const timeline = [
   { period: "2026–", title: "Hansung University", detail: "Student" },
   { period: "2020–", title: "remote-kakao", detail: "Author and maintainer" },
@@ -7,7 +9,7 @@ const timeline = [
   { period: "2017", title: "Started programming", detail: "" },
 ];
 
-type Project = {
+export type Project = {
   name: string;
   description: string;
   stack: string[];
@@ -94,7 +96,7 @@ const imageFor = (name: string) => {
 
 const ko = (s: string) => (/[가-힣]/.test(s) ? "ko" : undefined);
 
-export function ProjectTile(props: { project: Project }) {
+export function ProjectTile(props: { project: StarredProject }) {
   const p = () => props.project;
   const external = () => p().href?.startsWith("http");
   const image = () => imageFor(p().name);
@@ -119,7 +121,10 @@ export function ProjectTile(props: { project: Project }) {
             ? (p().stack[0] ?? "")
             : `${p().stack.slice(0, -1).join(", ")} & ${p().stack.at(-1)}`}
         </span>
-        <span class="tile-meta num">{p().year}</span>
+        <span class="tile-meta">
+          {p().year}
+          {p().stars && <span class="tile-stars">★{p().stars}</span>}
+        </span>
       </span>
     </>
   );

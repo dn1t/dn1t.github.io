@@ -1,7 +1,8 @@
 import { For } from "solid-js";
 
 import { Grid } from "./components/grid.tsx";
-import { IntroTile, ProjectTile, projects } from "./components/tile.tsx";
+import { IntroTile, ProjectTile } from "./components/tile.tsx";
+import { projects } from "./data/stars.ts";
 
 export function Page() {
   return (

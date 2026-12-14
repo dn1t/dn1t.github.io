@@ -199,6 +199,10 @@ main {
   flex-shrink: 0;
 }
 
+.tile-stars {
+  margin-left: 8px;
+}
+
 .intro-text {
   display: block;
   margin-bottom: 24px;

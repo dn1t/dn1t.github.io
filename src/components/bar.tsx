@@ -1,9 +1,9 @@
 import { For } from "solid-js";
 
 const links = [
-  { label: "Email", value: "me@tica.fun", href: "mailto:me@tica.fun" },
-  { label: "GitHub", value: "@dn1t", href: "https://github.com/dn1t" },
-  { label: "Instagram", value: "@dnlt.ek", href: "https://www.instagram.com/dnlt.ek" },
+  { label: "Email", href: "mailto:me@tica.fun" },
+  { label: "GitHub", href: "https://github.com/dn1t" },
+  { label: "Instagram", href: "https://www.instagram.com/dnlt.ek" },
 ];
 
 export function Bar() {

@@ -205,7 +205,7 @@ main {
 
 .intro-text {
   display: block;
-  margin-bottom: 24px;
+  margin-block: 20px 40px;
   font-size: 0.9375rem;
   line-height: 19px;
   text-wrap: pretty;
@@ -305,6 +305,10 @@ main {
     height: auto;
     min-height: 0;
     flex: 1;
+  }
+
+  .intro-text {
+    margin-block: 0 24px;
   }
 
   .timeline {

@@ -18,8 +18,8 @@ export function IntroTile() {
         <For each={timeline}>
           {(item) => (
             <li>
-              <span class="timeline-period muted num">{item.period}</span>
-              <span class="timeline-title">{item.title}</span>
+              <span class="muted num">{item.period}</span>
+              <span>{item.title}</span>
               <span class="timeline-detail muted">{item.detail}</span>
             </li>
           )}

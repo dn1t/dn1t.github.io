@@ -164,6 +164,7 @@ main {
 .tile-desc {
   margin-top: 6px;
   max-width: 30em;
+  text-wrap: pretty;
 }
 
 .tile-image {
@@ -216,24 +217,15 @@ main {
 }
 
 .timeline li {
-  display: flex;
+  display: grid;
+  grid-template-columns: 3rem auto minmax(min-content, 1fr);
   align-items: baseline;
   gap: 16px;
   border-top: 1px solid var(--line);
   padding: 11px 20px;
 }
 
-.timeline-period {
-  width: 48px;
-  flex-shrink: 0;
-}
-
-.timeline-title {
-  white-space: nowrap;
-}
-
 .timeline-detail {
-  margin-left: auto;
   text-align: right;
 }
 
@@ -279,11 +271,11 @@ main {
   }
 
   .grid.screen {
-    height: round(down, max(calc(100dvh - 35px), 36.1875rem), 1px);
+    height: round(down, max(calc(100dvh - 35px), 37.3125rem), 1px);
     grid-template-rows:
       repeat(
         2,
-        round(down, calc((round(down, max(calc(100dvh - 35px), 36.1875rem), 1px) - 3px) / 3), 1px)
+        round(down, calc((round(down, max(calc(100dvh - 35px), 37.3125rem), 1px) - 3px) / 3), 1px)
       )
       1fr;
   }

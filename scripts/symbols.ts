@@ -204,4 +204,8 @@ async function make(text: string, points: number[]): Promise<Symbols> {
 }
 
 export const withSymbols = (html: string, symbols: Symbols) =>
-  html.replace("</head>", `<style>${symbols.css}</style></head>`);
+  html.replace(
+    "</head>",
+    `<link rel="preload" as="font" type="font/woff2" href="/assets/${symbols.file}" crossorigin="anonymous">` +
+      `<style>${symbols.css}</style></head>`,
+  );

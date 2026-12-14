@@ -9,13 +9,18 @@ import {
   tomatoP3,
 } from "@radix-ui/colors";
 
+import siteCSS from "./site.css?raw";
+
 type Scale = Record<string, string>;
 
-// { gray9: "#8d8d8d" } -> "--gray-9:#8d8d8d;"
+// { gray9: "#8d8d8d" } -> "--gray-9:#8d8d8d;", only for variables site.css uses
 const vars = (...scales: Scale[]) =>
   scales
     .flatMap((scale) =>
-      Object.entries(scale).map(([key, value]) => `--${key.replace(/(\d+)$/, "-$1")}:${value};`),
+      Object.entries(scale)
+        .map(([key, value]) => [`--${key.replace(/(\d+)$/, "-$1")}`, value])
+        .filter(([name]) => siteCSS.includes(`var(${name})`))
+        .map(([name, value]) => `${name}:${value};`),
     )
     .join("");
 

@@ -3,7 +3,7 @@ import type { ParentProps } from "solid-js";
 import switzer from "../assets/switzer.woff2?url";
 import { colorsCSS } from "../styles/colors.ts";
 
-import siteCSS from "../styles/site.css?url";
+import siteCSS from "../styles/site.css?inline";
 
 const title = "david lee";
 const description = "Student developer and designer in Seoul. Making apps for iOS and the web.";
@@ -27,8 +27,7 @@ export function Document(props: ParentProps) {
         <meta property="og:url" content={url} />
         <link rel="preload" as="font" type="font/woff2" href={switzer} crossorigin="anonymous" />
         {/* oxlint-disable-next-line solid/no-innerhtml */}
-        <style innerHTML={colorsCSS} />
-        <link rel="stylesheet" href={siteCSS} />
+        <style innerHTML={colorsCSS + siteCSS} />
         {/* oxlint-disable-next-line solid/no-innerhtml */}
         <script innerHTML={copyScript} />
       </head>

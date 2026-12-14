@@ -49,7 +49,7 @@ samp {
 
 ::selection {
   background: var(--accent);
-  color: #fff;
+  color: #000;
 }
 
 a:focus-visible {

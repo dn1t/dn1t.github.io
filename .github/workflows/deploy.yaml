@@ -33,6 +33,10 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
+      - run: pnpm lint
+
+      - run: pnpm typecheck
+
       - name: Restore Switzer from secrets
         env:
           SWITZER_1: ${{ secrets.SWITZER_1 }}

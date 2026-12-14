@@ -1,4 +1,4 @@
-import { projects as written, type Project } from "../components/tile.tsx";
+import { projects as written, type Project } from "./site.ts";
 
 export type StarredProject = Project & { stars?: number };
 

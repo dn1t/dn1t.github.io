@@ -1,4 +1,4 @@
-import { projects } from "../components/tile.tsx";
+import { projects } from "../data/site.ts";
 
 const terms = [
   "Seoul",

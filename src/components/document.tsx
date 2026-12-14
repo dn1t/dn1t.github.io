@@ -11,7 +11,7 @@ export function Document(props: ParentProps) {
         <meta charset="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-        <title>David Lee</title>
+        <title>david lee</title>
         {/* oxlint-disable-next-line solid/no-innerhtml */}
         <style innerHTML={colorsCSS} />
         <link rel="stylesheet" href={siteCSS} />

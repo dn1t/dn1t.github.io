@@ -48,7 +48,7 @@ samp {
 }
 
 ::selection {
-  background: var(--accent);
+  background: color-mix(in srgb, var(--accent) 99%, transparent);
   color: #000;
 }
 
